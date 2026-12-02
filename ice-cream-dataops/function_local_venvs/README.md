@@ -1,5 +1,7 @@
-# Local Function Quality Assurance    vvv
+# Local Function Quality Assurance    
 
 This directory contains virtual environments for running functions locally. This is
 intended to test the function before deploying it to CDF or to debug issues with a deployed function.
+
+Addinf this line for do the commit
 
